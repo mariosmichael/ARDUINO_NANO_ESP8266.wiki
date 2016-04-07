@@ -1,6 +1,7 @@
 Welcome to my project for ARDUINO_NANO_ESP8266 !
 
 Equiptment you will need: 
+
 1) 1 X 1K Resistor
 
 2) 1 X 2K Resistor
